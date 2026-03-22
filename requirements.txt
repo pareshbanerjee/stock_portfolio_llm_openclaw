@@ -1,0 +1,7 @@
+starlette
+uvicorn
+yfinance
+pandas
+numpy
+openai
+python-dotenv
